@@ -1,0 +1,17 @@
+.main-content {
+  margin: 16px;
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 4px;
+  min-height: calc(100vh - 148px);
+}
+
+.main-content h1 {
+  margin-bottom: 8px;
+  color: #262626;
+}
+
+.main-content > p {
+  color: #666;
+  margin-bottom: 24px;
+}

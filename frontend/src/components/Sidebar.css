@@ -1,0 +1,17 @@
+.sidebar {
+  background-color: #fff !important;
+  border-right: 1px solid #f0f0f0;
+}
+
+.sidebar .ant-menu {
+  border-right: none;
+}
+
+.sidebar .ant-menu-item {
+  margin: 8px 0;
+}
+
+.sidebar .ant-menu-item-selected {
+  background-color: #e6f7ff !important;
+  color: #1890ff !important;
+}
